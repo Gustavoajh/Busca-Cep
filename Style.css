@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(imagens/581842.png);
+    background-size: cover;
+    font-family: "SUSE Mono", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: rgb(255, 255, 255);
+    padding: 30px 30px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px 8px rgba(0,0,0,0.67);
+    width: 500px;
+    text-align: center;
+}
